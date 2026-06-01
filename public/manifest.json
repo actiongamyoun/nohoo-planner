@@ -1,0 +1,11 @@
+{
+  "name": "노후 플래너",
+  "short_name": "nohoo",
+  "description": "입력 4개로 시작하는 노후 계획",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F5EFE6",
+  "theme_color": "#F5EFE6",
+  "orientation": "portrait",
+  "icons": []
+}

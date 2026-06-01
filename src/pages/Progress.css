@@ -1,0 +1,252 @@
+.progress-page {
+  min-height: 100vh;
+}
+
+/* Hero */
+.progress-hero {
+  background: linear-gradient(135deg, var(--accent-soft) 0%, rgba(232, 212, 176, 0.3) 100%);
+  border: 1px solid rgba(200, 168, 118, 0.4);
+  border-radius: var(--r-xl);
+  padding: 24px 22px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-hero::before {
+  content: '';
+  position: absolute;
+  top: -40%;
+  right: -20%;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(200, 168, 118, 0.3), transparent 70%);
+  pointer-events: none;
+}
+
+.ph-total {
+  font-family: var(--font-display);
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  color: var(--text);
+  line-height: 1.1;
+  position: relative;
+}
+
+.ph-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  margin-top: 6px;
+  position: relative;
+}
+
+.ph-growth {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  padding: 8px 14px;
+  background: var(--card-elev);
+  border-radius: var(--r-full);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  position: relative;
+}
+
+.ph-growth.positive { color: var(--success); }
+.ph-growth.negative { color: var(--danger); }
+
+.ph-period {
+  font-size: 10px;
+  color: var(--text-3);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-left: 4px;
+}
+
+/* Chart */
+.chart-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 14px;
+}
+
+.chart-wrap {
+  width: 100%;
+  height: 200px;
+}
+
+/* Assets list (display) */
+.assets-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.asset-row-large {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+}
+
+.arl-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.arl-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+}
+
+.arl-name {
+  font-size: 14px;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.arl-amount {
+  font-family: var(--font-mono);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.02em;
+}
+
+/* Edit form */
+.assets-edit {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.edit-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+/* Reminder */
+.reminder-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+}
+
+.reminder-card.urgent {
+  background: var(--warn-soft);
+  border-color: rgba(201, 134, 59, 0.3);
+}
+
+.reminder-icon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.reminder-content {
+  flex: 1;
+}
+
+.reminder-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.reminder-card.urgent .reminder-title {
+  color: var(--warn);
+}
+
+.reminder-desc {
+  font-size: 11px;
+  color: var(--text-3);
+}
+
+/* History */
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.history-item {
+  display: grid;
+  grid-template-columns: 1fr auto auto auto;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+}
+
+.hi-date {
+  font-size: 12px;
+  color: var(--text-2);
+}
+
+.hi-amount {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.hi-change {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: var(--r-sm);
+  min-width: 50px;
+  text-align: right;
+}
+
+.hi-change.pos {
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.hi-change.neg {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.hi-delete {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--bg-alt);
+  color: var(--text-3);
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  padding: 0;
+  line-height: 1;
+}
+
+.hi-delete:hover {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
